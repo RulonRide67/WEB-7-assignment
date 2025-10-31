@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>jQuery Tasks</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<!-- TASK 1 -->
+<h2>Task 1 - Selectors</h2>
+<div id="testId">Original ID text</div>
+<p class="testClass">Original class text</p>
+<span>Original span</span>
+
+<!-- TASK 2 -->
+<h2>Task 2 - Hide/Show</h2>
+<p id="hideShowText">This text will hide/show</p>
+<button id="hideBtn">Hide</button>
+<button id="showBtn">Show</button>
+<button id="toggleBtn">Toggle</button>
+
+<!-- TASK 3 -->
+<h2>Task 3 - Fade</h2>
+<img id="fadeImage" src="https://picsum.photos/100" alt="test image">
+<button id="fadeInBtn">Fade In</button>
+<button id="fadeOutBtn">Fade Out</button>
+
+<!-- TASK 4 -->
+<h2>Task 4 - Slide</h2>
+<button id="slideBtn">Slide Toggle</button>
+<div id="slidePanel">Slide panel content</div>
+
+<!-- TASK 5 -->
+<h2>Task 5 - Add/Remove</h2>
+<ul id="itemList">
+    <li>First item</li>
+</ul>
+<button id="addBtn">Add Item</button>
+<button id="removeBtn">Remove Item</button>
+
+<!-- TASK 6 -->
+<h2>Task 6 - Attributes</h2>
+<img id="changeableImg" src="https://picsum.photos/101" alt="image1">
+<button id="changeImgBtn">Change Image</button>
+
+<!-- TASK 7 -->
+<h2>Task 7 - Form</h2>
+<input type="text" id="nameInput" placeholder="Enter name">
+<div id="liveText">Live text will appear here</div>
+
+<!-- TASK 8-10 -->
+<h2>Task 8 - Basic Animation</h2>
+<button id="animateBtn1">Animate Right</button>
+
+<h2>Task 9 - Sequential Animation</h2>
+<button id="animateBtn2">Sequential Move</button>
+
+<h2>Task 10 - Combined Animation</h2>
+<button id="animateBtn3">Combined Effects</button>
+
+<button id="resetBtn">Reset All</button>
+<div id="animBox"></div>
+
+<!-- TASK 11 - Image Gallery -->
+<h2>Task 11 - Image Gallery</h2>
+
+<div>
+    <img id="galleryMain" src="https://picsum.photos/300/200?1" style="width:300px; height:200px; border:1px solid #000; margin:10px 0;">
+</div>
+
+<div>
+    <img class="galleryThumb" src="https://picsum.photos/80/60?1" data-big="https://picsum.photos/300/200?1" style="width:80px; height:60px; margin:5px; cursor:pointer; border:1px solid #ccc;">
+    <img class="galleryThumb" src="https://picsum.photos/80/60?2" data-big="https://picsum.photos/300/200?2" style="width:80px; height:60px; margin:5px; cursor:pointer; border:1px solid #ccc;">
+    <img class="galleryThumb" src="https://picsum.photos/80/60?3" data-big="https://picsum.photos/300/200?3" style="width:80px; height:60px; margin:5px; cursor:pointer; border:1px solid #ccc;">
+</div>
+
+<button id="galleryFadeBtn">Fade Toggle</button>
+<button id="galleryEnlargeBtn">Enlarge</button>
+
+<script src="script.js"></script>
+</body>
+</html>
